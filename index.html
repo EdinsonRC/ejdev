@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <!-- SEO básico -->
+  <meta
+    name="description"
+    content="Portafolio de Edinson Rosadio Carrillo (EJDev). Diseñador gráfico y desarrollador web en Lima, Perú. Proyectos web, identidad visual y contacto directo."
+  />
+  <meta name="author" content="Edinson Javier Rosadio Carrillo" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://github.io" />
+
+  <!-- Color de la barra del navegador en móvil -->
+  <meta
+    name="theme-color"
+    content="#E3EDFC"
+    media="(prefers-color-scheme: light)"
+  />
+  <meta
+    name="theme-color"
+    content="#0b1120"
+    media="(prefers-color-scheme: dark)"
+  />
+
+  <!-- Vista previa al compartir en WhatsApp, LinkedIn y Facebook (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:site_name" content="EJDev" />
+  <meta
+    property="og:title"
+    content="EJDev - Diseño gráfico y desarrollo web"
+  />
+  <meta
+    property="og:description"
+    content="Transformo ideas en diseños y experiencias digitales desde Lima, Perú."
+  />
+  <meta property="og:url" content="https://github.io" />
+  <meta
+    property="og:image"
+    content="https://github.io"
+  />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta
+    property="og:image:alt"
+    content="Vista previa del portafolio de Edinson Rosadio (EJDev)"
+  />
+
+  <!-- Vista previa en X / Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:title"
+    content="EJDev - Diseño gráfico y desarrollo web"
+  />
+  <meta
+    name="twitter:description"
+    content="Transformo ideas en diseños y experiencias digitales desde Lima, Perú."
+  />
+  <meta
+    name="twitter:image"
+    content="https://github.io"
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" href="img/ejdev_logo.svg" type="image/svg+xml" />
+    <title>EJDev - Tú presencia web empieza aquí</title>
+    <link rel="shortcut icon" href="img/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="cabecera">
+      <nav class="navegacion">
+        <a href="" class="logo"
+          ><img src="img/ejdev_logo.svg" alt="Logo Edinson"
+        /></a>
+        <div class="main">
+          <a href="#" id="btn-tema" aria-label="Cambiar a modo oscuro">
+            <i class="fa-solid fa-moon"></i>
+          </a>
+          <!-- <button class="contact">Contactanos</button> -->
+          <i class="fa-solid fa-bars" id="abrirMenu" onclick="abrirVent()"></i>
+        </div>
+      </nav>
+    </header>
+    <section class="menu" id="desplegable">
+      <a href="" class="logo__main"
+        ><img src="img/ejdev_logo_blanco.svg" alt=""
+      /></a>
+      <div class="main__li">
+        <i class="fa-solid fa-xmark" onclick="cerrarVent()"></i>
+        <ul class="menu__listas">
+          <li class="listas"><a href="#home">Home</a></li>
+          <li class="listas"><a href="#about">About</a></li>
+          <li class="listas"><a href="#portafolio">Portafolio</a></li>
+          <li class="listas"><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="ord__redes">
+        <h2 class="sigue">Sigueme en redes</h2>
+        <ul class="redesociales">
+          <li class="behance">
+            <a href="https://www.behance.net/edirosadiocarrillo" target="_blank"
+              ><i class="fa-brands fa-behance" title="Behance"></i
+            ></a>
+          </li>
+          <li class="github">
+            <a href="https://github.com/EdinsonRC" target="_blank"
+              ><i class="fa-brands fa-github" title="Github"></i
+            ></a>
+          </li>
+          <li class="linkedin">
+            <a
+              href="https://www.linkedin.com/in/edinson-rosadio-carrillo"
+              target="_blank"
+              ><i class="fa-brands fa-linkedin-in" title="Linkedin"></i
+            ></a>
+          </li>
+          <li class="instagram">
+            <a href="https://www.instagram.com/edinsonrosadio/" target="_blank"
+              ><i class="fa-brands fa-instagram" title="Instagram"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="contentUno" id="home">
+      <img class="personaje" src="img/sinfondo2.png" alt="personaje" />
+      <h1 class="titulo">Hola soy <span class="name">Edinson</span></h1>
+      <br />
+      <p class="parrafoDiseno">
+        y soy
+        <span class="textDeco"
+          >Diseñador gráfico y <br />
+          desarrollador web</span
+        >
+      </p>
+      <br />
+      <p class="textMaquina">
+        Soy de Lima, Perú. Transformo ideas en diseños y experiencias digitales.
+      </p>
+      <section class="btn-cv-proyectos">
+        <a
+          href="EDINSON-ROSADIO-CARRILLO-2026.pdf"
+          download="Edinson-Rosadio_cv"
+          class="btn_descargarCV"
+          >Ver CV</a
+        >
+        <a href="#portafolio" class="btn_proyectos">Proyectos</a>
+      </section>
+      <img class="mouse" src="img/scroll.svg" alt="" />
+    </section>
+
+    <section class="contenDos" id="about">
+      <img
+        src="img/edinson_github.jpg"
+        alt="Edinson Rosadio Carrillo"
+        class="img-perfilabout"
+      />
+      <article>
+        <h2 class="about">About</h2>
+        <p class="historia">
+          Soy un diseñador gráfico, que en el 2013 inicie en el mundo de la
+          impresión en gran formato, offset y redes sociales Actualmente recido
+          en Lima - Perú, y estoy ampliando mis conocimientos en desarrollo web.
+          Me apasiona combinar creatividad y tecnología para crear experiencias
+          digitales atractivas, funcionales y modernas. En mi trayecto como
+          diseñador trabaje con grandes empresas del rubro Hotelero,
+          gastronomico, retail, Casinos, entre otros; eh trabajado en proyectos
+          publicitarios en diseño e impresión de afiches, volantes, tarjetas,
+          vallas publicitarias, etc.
+        </p>
+      </article>
+    </section>
+
+    <section class="portafolio" id="portafolio">
+      <h2 class="proyectos-web">Proyectos web</h2>
+      <article class="web-1">
+        <img
+          src="img/Mockup-web-mungraf"
+          alt="web mungra"
+          class="imgprimera-web"
+        />
+        <p class="titulo-item">Mungraf.pe</p>
+        <p class="resumen-web">
+          Realizado para una cotización rapida para sus clientes.
+        </p>
+        <a href="#" class="btn-verproyecto">Ver proyecto</a>
+      </article>
+
+      <article class="web-2">
+        <img
+          src="img/Mockup-web-agenda_tareas_celular.jpeg"
+          alt="Agenda Tareas"
+          class="imgagendatareas"
+        />
+        <p class="titulo-item">Agenda de tareas</p>
+        <p class="resumen-web">Programador de tareas para el día a día.</p>
+        <a
+          href="https://agendatarea.vercel.app/"
+          class="btn-verproyecto"
+          target="_blank"
+          >Ver proyecto</a
+        >
+      </article>
+
+      <article class="web-3">
+        <img
+          src="img/Mockup-web-alura-celular.jpeg"
+          alt="Encriptador de vocales"
+          class="imgalura"
+        />
+        <p class="titulo-item">Encriptador de Texto - Alura</p>
+        <p class="resumen-web">
+          encripta y desncripta un texto modificando las vocales.
+        </p>
+        <a
+          href="https://edinsonrc.github.io/encriptador/"
+          class="btn-verproyecto"
+          target="_blank"
+          >Ver proyecto</a
+        >
+      </article>
+
+      <article class="web-4">
+        <img
+          src="img/Mockup-web-amigosecreto-celular.jpeg"
+          alt="Amigo secreto"
+          class="imgamigosecreto"
+        />
+        <p class="titulo-item">Amigo Seceto</p>
+        <p class="resumen-web">
+          Proyecto realiza el sorteo de los nombres ingresados.
+        </p>
+        <a
+          href="https://edinsonrc.github.io/amigosecreto/"
+          class="btn-verproyecto"
+          target="_blank"
+          >Ver proyecto</a
+        >
+      </article>
+    </section>
+
+    <section id="contacto">
+      <div class="contacta">
+        <p class="contactsubtitle">Enviame un mensaje</p>
+        <p class="titulo-form">
+          ¿Tienes alguna propuesta o simplemente quieres saludar? ¡Adelante!
+        </p>
+        <a href="https://wa.me" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">Hablame por whatsapp</a>
+      </div>
+    </section>
+
+    <footer>
+      <img src="img/ejdev_logo_blanco.svg" alt="Logo Edinson" />
+
+      <section class="redespie">
+        <p class="parafosuscripcion">
+          ¿Quieres saber cuándo publico contenido nuevo? Ingresa tu email para
+          unirte a mi newsletter gratuita:
+        </p>
+        <form action="https://formspree.io/f/xbgyblyr" id="form-suscripcion" method="POST">
+          <input type="email" name="email" placeholder="jean@ejemplo.com" required/>
+          <input
+    type="text"
+    name="_gotcha"
+    class="campo-trampa"
+    tabindex="-1"
+    autocomplete="off"
+    aria-hidden="true"
+  />
+          <button
+    type="submit"
+    class="btn-enviar-correo"
+    aria-label="Suscribirme al newsletter"
+  ><i class="fa-solid fa-arrow-right-long"></i></button>
+        </form>
+        <p id="estado-suscripcion" class="estado-suscripcion" aria-live="polite"></p>
+        <article class="seguirredes">
+          <a href="https://www.behance.net/edirosadiocarrillo" target="_blank"
+            ><i class="fa-brands fa-behance" title="Behance"></i
+          ></a>
+          <a href="https://github.com/EdinsonRC" target="_blank"
+            ><i class="fa-brands fa-github" title="Github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/edinson-rosadio-carrillo"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin-in" title="Linkedin"></i
+          ></a>
+          <a href="https://www.instagram.com/edinsonrosadio/" target="_blank"
+            ><i class="fa-brands fa-instagram" title="Instagram"></i
+          ></a>
+        </article>
+      </section>
+      <p class="derechos">
+        © 2026 - 🚀Edinson Rosadio Carrillo. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
